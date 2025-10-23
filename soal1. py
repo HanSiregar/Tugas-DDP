@@ -1,0 +1,21 @@
+namaKendaraan = "Beat Street"
+jenisKendaraan = "motor"
+ccKendaraan = 109.5
+warnaKendaraan = "Hitam"
+rodaKendaraan = 2
+
+data_kendaraan = [
+ namaKendaraan, jenisKendaraan, ccKendaraan, warnaKendaraan, rodaKendaraan
+]
+print(data_kendaraan)
+
+hargaKendaraan = 5000
+tipeKendaraan = "matic"
+
+data_kendaraan.append(hargaKendaraan)
+data_kendaraan.append(tipeKendaraan)
+print(data_kendaraan)
+
+merkKendaraan = "Honda"
+data_kendaraan.insert(2, merkKendaraan)
+print(data_kendaraan)
